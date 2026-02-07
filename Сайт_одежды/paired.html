@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <title>Современная тувинская одежда</title>
+    <meta name="description" content="Современная тувинская национальная одежда - сочетание традиций и актуальных трендов" />
+    <link rel="stylesheet" href="globals.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="modern_style.css" />
+  </head>
+  <body>
+    <div class="frame">
+      <header class="header">
+        <nav class="navbar" role="navigation" aria-label="Основная навигация">
+          <a href="index.html" class="text-wrapper-7">О нас</a>
+          <a href="modern.html" class="text-wrapper-8">Современные</a>
+          <a href="traditional.html" class="text-wrapper-9">Традиционные</a>
+          <a href="paired.html" class="text-wrapper-10 active">Парные</a>
+        </nav>
+        <div class="header-icons">
+          <a href="#basket" class="basket" aria-label="Корзина">
+            <img src="img/basket.png" alt="Корзина" />
+          </a>
+          <a href="#account" class="account" aria-label="Личный кабинет">
+            <img src="img/account.png" alt="Личный кабинет" />
+          </a>
+        </div>
+      </header>
+      <main class="modern-main">
+        <section class="modern-hero">
+          <h1 class="modern-title">Парная национальная коллекция</h1>
+          <p class="modern-subtitle">Парная тувинская национальная одежда в традиционном прочтении</p>
+        </section>
+        
+        <section class="filters-section">
+          <div class="filters-container">
+            <div class="filter-group">
+              <label for="category-filter">Категория:</label>
+              <select id="category-filter">
+                <option value="all">Все категории</option>
+                <option value="women">Женская одежда</option>
+                <option value="men">Мужская одежда</option>
+                <option value="accessories">Аксессуары</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label for="price-filter">Цена:</label>
+              <select id="price-filter">
+                <option value="all">Любая цена</option>
+                <option value="low">До 3000 ₽</option>
+                <option value="medium">3000-7000 ₽</option>
+                <option value="high">От 7000 ₽</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label for="size-filter">Размер:</label>
+              <select id="size-filter">
+                <option value="all">Все размеры</option>
+                <option value="s">S</option>
+                <option value="m">M</option>
+                <option value="l">L</option>
+                <option value="xl">XL</option>
+              </select>
+            </div>
+          </div>
+        </section>
+        
+        <section class="products-section">
+          <div class="products-container">
+            <!-- Карточка товара 1 -->
+            <div class="product-card">
+              <div class="product-image">
+                <img src="img/product/modern1.png" alt="Современное тувинское платье с орнаментом" />
+                <button class="wishlist-btn" aria-label="Добавить в избранное">♡</button>
+              </div>
+              <div class="product-info">
+                <h3 class="product-title">Платье "Алдын-Кыс"</h3>
+                <p class="product-description">Элегантное платье с традиционным орнаментом и современным кроем</p>
+                <div class="product-price">4 500 ₽</div>
+                <button class="add-to-cart-btn">В корзину</button>
+              </div>
+            </div>
+            
+            <!-- Карточка товара 2 -->
+            <div class="product-card">
+              <div class="product-image">
+                <img src="img/product/modern2.png" alt="Современная тувинская блуза" />
+                <button class="wishlist-btn" aria-label="Добавить в избранное">♡</button>
+              </div>
+              <div class="product-info">
+                <h3 class="product-title">Блуза "Херел"</h3>
+                <p class="product-description">Легкая блуза с элементами национального декора</p>
+                <div class="product-price">3 200 ₽</div>
+                <button class="add-to-cart-btn">В корзину</button>
+              </div>
+            </div>
+            
+            <!-- Карточка товара 3 -->
+            <div class="product-card">
+              <div class="product-image">
+                <img src="img/product/modern3.png" alt="Тувинский жилет в современном стиле" />
+                <button class="wishlist-btn" aria-label="Добавить в избранное">♡</button>
+              </div>
+              <div class="product-info">
+                <h3 class="product-title">Жилет "Чечен"</h3>
+                <p class="product-description">Стильный жилет с традиционной вышивкой</p>
+                <div class="product-price">5 800 ₽</div>
+                <button class="add-to-cart-btn">В корзину</button>
+              </div>
+            </div>
+            
+            <!-- Карточка товара 4 -->
+            <div class="product-card">
+              <div class="product-image">
+                <img src="img/product/modern4.png" alt="Тувинская юбка с орнаментом" />
+                <button class="wishlist-btn" aria-label="Добавить в избранное">♡</button>
+              </div>
+              <div class="product-info">
+                <h3 class="product-title">Юбка "Тыва"</h3>
+                <p class="product-description">Юбка-миди с национальными мотивами</p>
+                <div class="product-price">3 900 ₽</div>
+                <button class="add-to-cart-btn">В корзину</button>
+              </div>
+            </div>
+            
+            <!-- Карточка товара 5 -->
+            <div class="product-card">
+              <div class="product-image">
+                <img src="img/product/modern1.png" alt="Тувинский кардиган" />
+                <button class="wishlist-btn" aria-label="Добавить в избранное">♡</button>
+              </div>
+              <div class="product-info">
+                <h3 class="product-title">Кардиган "Улуг-Хем"</h3>
+                <p class="product-description">Уютный кардиган с элементами тувинского орнамента</p>
+                <div class="product-price">6 500 ₽</div>
+                <button class="add-to-cart-btn">В корзину</button>
+              </div>
+            </div>
+            
+            <!-- Карточка товара 6 -->
+            <div class="product-card">
+              <div class="product-image">
+                <img src="img/product/modern2.png" alt="Тувинское платье-рубашка" />
+                <button class="wishlist-btn" aria-label="Добавить в избранное">♡</button>
+              </div>
+              <div class="product-info">
+                <h3 class="product-title">Платье-рубашка "Сылдыс"</h3>
+                <p class="product-description">Универсальное платье-рубашка с национальными узорами</p>
+                <div class="product-price">4 800 ₽</div>
+                <button class="add-to-cart-btn">В корзину</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <img class="image" src="img/image.png" alt="Декоративный элемент" />
+        <nav class="foter" role="navigation" aria-label="Навигация в подвале">
+          <a href="index.html" class="text-wrapper">О нас</a>
+          <a href="modern.html" class="text-wrapper">Современные</a>
+          <a href="traditional.html" class="text-wrapper-2">Традиционные</a>
+          <a href="paired.html" class="div active_9">Парные</a>
+        </nav>
+        <img class="image" src="img/image.png" alt="Декоративный элемент" role="presentation" />
+        <div class="view" role="navigation" aria-label="Социальные сети">
+          <a href="#vk" aria-label="ВКонтакте">
+            <img class="img" src="img/vkontakte-1.png" alt="ВКонтакте" />
+          </a>
+          <a href="#instagram" aria-label="Instagram">
+            <img class="img" src="img/instagram-1.png" alt="Instagram" />
+          </a>
+          <a href="#telegram" aria-label="Telegram">
+            <img class="img" src="img/telegram-1.png" alt="Telegram" />
+          </a>
+          <a href="#facebook" aria-label="Facebook">
+            <img class="img" src="img/facebook-1.png" alt="Facebook" />
+          </a>
+          <a href="mailto:contact@example.com" aria-label="Email">
+            <img class="img" src="img/email-1.png" alt="Email" />
+          </a>
+        </div>
+        <div class="coopyright">
+          <img class="copyright" src="img/copyright-1.png" alt="" role="presentation" />
+          <p class="text-wrapper-4">Монгуш Э.Ш.</p>
+        </div>
+      </footer>
+    </div>
+    
+    <script>
+      // Простой скрипт для добавления товаров в корзину
+      document.addEventListener('DOMContentLoaded', function() {
+        const addToCartButtons = document.querySelectorAll('.add-to-cart-btn');
+        
+        addToCartButtons.forEach(button => {
+          button.addEventListener('click', function() {
+            const productCard = this.closest('.product-card');
+            const productTitle = productCard.querySelector('.product-title').textContent;
+            const productPrice = productCard.querySelector('.product-price').textContent;
+            
+            // В реальном приложении здесь будет логика добавления в корзину
+            alert(`Товар "${productTitle}" добавлен в корзину!`);
+            
+            // Визуальная обратная связь
+            const originalText = this.textContent;
+            this.textContent = 'Добавлено!';
+            this.style.backgroundColor = '#624533';
+            
+            setTimeout(() => {
+              this.textContent = originalText;
+              this.style.backgroundColor = '';
+            }, 2000);
+          });
+        });
+        
+        // Обработка кнопок избранного
+        const wishlistButtons = document.querySelectorAll('.wishlist-btn');
+        
+        wishlistButtons.forEach(button => {
+          button.addEventListener('click', function() {
+            if (this.textContent === '♡') {
+              this.textContent = '♥';
+              this.style.color = '#e74c3c';
+            } else {
+              this.textContent = '♡';
+              this.style.color = '';
+            }
+          });
+        });
+        
+        // Простая фильтрация (для демонстрации)
+        const categoryFilter = document.getElementById('category-filter');
+        const priceFilter = document.getElementById('price-filter');
+        const sizeFilter = document.getElementById('size-filter');
+        
+        [categoryFilter, priceFilter, sizeFilter].forEach(filter => {
+          filter.addEventListener('change', function() {
+            // В реальном приложении здесь будет логика фильтрации товаров
+            console.log('Фильтр изменен:', this.id, this.value);
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
